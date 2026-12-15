@@ -46,7 +46,7 @@ function verificar() {
         }
 
         res.style.textAlign = 'center'
-        res.innerHTML = `Detectamos ${genero} com ${idade} anos.`
+        res.innerHTML = `Detectamos ${genero} com ${idade} ${idade === 1 ? 'ano' : 'anos'}.`
         res.appendChild(img)
     }
 }
